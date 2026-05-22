@@ -18,8 +18,8 @@ label {
     font-size: 16px;
     color: #1565c0;
     font-weight: bold;
-    display: inline-block;
-    width: 80px; /* Reduzi um pouco para não afastar tanto o input */
+    display: inline-block;   
+    width: 80px;
     text-align: right;
     margin-right: 10px;
 }
@@ -73,7 +73,7 @@ button:hover {
     filter: brightness(1.1);
 }
 
-/* Mudamos para uma classe específica para o botão Limpar não bugar com os botões da lista */
+/*  botão Limpar */
 .btn-limpar {
     background-color: #78909c !important; /* Força o cinza azulado */
 }
