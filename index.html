@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="btn-noturno" onclick="toggleDarkMode()">🌙</button> 
+
+    <h1> Lista de Tarefas 📋 </h1>
+
+        <label for="novaTarefa">Tarefa:</label>
+        <input type="text" id="novaTarefa" placeholder="Digite uma tarefa">
+        <br><br>
+
+        <h2 id="resultado"></h2>
+        
+        <button onclick="adicionarTarefa()">Adicionar ✅ </button>
+       <button class="btn-limpar" onclick="limparCampos()">Limpar Campos🔄</button>    
+     <ul id="lista-tarefas"></ul>    
+    <script src="script.js"></script>
+</body>
+</html>
